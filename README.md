@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/Workman-Queue-Gearman/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/Workman-Queue-Gearman/actions)
 # NAME
 
 Workman::Queue::Gearman - queue manager for Workman
